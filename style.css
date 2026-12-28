@@ -226,7 +226,8 @@ h1.big { font-size: clamp(2.8rem, 10vw, 5rem); text-shadow: 0 4px 18px rgba(255,
 /* ---------- 4. photos ---------- */
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(150px, 210px));
+  justify-content: center;
   gap: 22px;
   width: min(760px, 100%);
   padding: 10px;
@@ -244,7 +245,7 @@ h1.big { font-size: clamp(2.8rem, 10vw, 5rem); text-shadow: 0 4px 18px rgba(255,
 .polaroid:hover { transform: rotate(0deg) scale(1.04); }
 .polaroid.zoom { position: relative; z-index: 5; transform: rotate(0deg) scale(1.35); box-shadow: 0 25px 60px rgba(120, 60, 100, 0.35); }
 .polaroid img, .polaroid .ph {
-  display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 3px;
+  display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 20%; border-radius: 3px;
 }
 .polaroid .ph {
   display: flex; align-items: center; justify-content: center;

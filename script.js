@@ -3,7 +3,7 @@
    Put photos in the "photos" folder with these exact names.
    ========================================================= */
 const CONFIG = {
-  name: "Cutie",
+  name: "Ayesha",
   age: 15,
   from: "Hamyal",
   letter: [
@@ -13,10 +13,9 @@ const CONFIG = {
     "Never stop being you. 💕",
   ],
   photos: [
-    { src: "photos/1.jpg", caption: "this smile 🥹" },
-    { src: "photos/2.jpg", caption: "best memories" },
+    { src: "photos/1.jpg", caption: "that smile 🥹" },
+    { src: "photos/2.jpg", caption: "marshmallow queen 😂" },
     { src: "photos/3.jpg", caption: "so pretty 🌷" },
-    { src: "photos/4.jpg", caption: "forever fav 💕" },
   ],
   finalMessage:
     "You're growing into such an amazing person. Stay kind, stay happy and keep shining, today and always. 🌸✨",
