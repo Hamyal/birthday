@@ -1,14 +1,12 @@
 /* =========================================================
-   EDIT HERE: name, age, message and photos 💖
+   EDIT HERE: name, message and photos 💖
    Put photos in the "photos" folder with these exact names.
    ========================================================= */
 const CONFIG = {
   name: "Ayesha",
-  age: 15,
   from: "Hamyal",
   letter: [
     "Happy birthday! I couldn't be there to give you a gift in person, so I made you this little corner of the internet instead 🌸",
-    "Fifteen looks so good on you. You're kind, funny, smart and honestly one of the sweetest people I know.",
     "I hope this year brings you lots of laughs, good friends, big dreams and everything that makes you smile.",
     "Never stop being you. 💕",
   ],
@@ -31,7 +29,6 @@ let current = 0;
 
 function fillText() {
   $$(".name").forEach((el) => (el.textContent = CONFIG.name));
-  $$(".age").forEach((el) => (el.textContent = CONFIG.age));
   $("#letter-sign").textContent = `with love, ${CONFIG.from} 💌`;
   $("#final-sign").textContent = `— with love, ${CONFIG.from} 💖`;
   $("#final-text").textContent = CONFIG.finalMessage;
